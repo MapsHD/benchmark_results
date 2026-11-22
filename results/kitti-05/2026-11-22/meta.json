@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-22",
+  "label": "Canonical bag, full pipeline (steps 1-6), qt64 default configs",
+  "source": "start_benchmark.sh on branch KITTI-canonical, commit cffd20d; hdmapping-lio from benchmark-HDMapping_LIO-to-HDMapping c63e6b0 (HDMapping 5d43160)",
+  "orchestration_commit": "cffd20d",
+  "notes": "Ground truth: KITTI odometry poses (Velodyne frame), time offset fitted to the IMU (+0.376 s after the bag's first scan; gyro z vs ground-truth yaw rate, rms 0.0044 rad/s). All algorithms run with their QT64 (Oxford Spires) canonical defaults, except hdmapping-lio: HDMapping GUI preset 3 with skip_first_file = false (sensor_overrides.conf, hdl64). Same caveats as KITTI 07: rings estimated from elevation bins, point times assume the scan starts at the header stamp, the canonical bag is re-sliced to 100 ms. APE is aligned at the first pose (evo --align_origin). Partial trajectories (APE covers only the recorded part, so it is not comparable): rko-lio stopped after 18% of the sequence, nv-liom 49%, DALI-SLAM 52%, MAP-LIO 54%; genz-icp 93%, super-lio 96%. pv-lio crashed after one pose (no result). voxel-map trajectory did not move (fallback alignment). LOAM-Livox skipped (needs Livox input)."
+}

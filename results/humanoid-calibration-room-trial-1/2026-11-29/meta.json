@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-29",
+  "label": "Full pipeline run (steps 1–9), all 51 algorithms",
+  "source": "start_benchmark.sh from the Bunker-DVI-Dataset-reg-1 orchestration branch (e962345 + Step 8 per-map time limit, d1aa6ea) on HUMANOID-LIO calibration-room trial 1; bag converted from Mandeye raw data with mandeye-ws_noetic and named reg-1.bag; conversion_tum_step4/ground_truth.tum replaced with the HUMANOID-LIO ground truth",
+  "orchestration_commit": "d1aa6ea",
+  "notes": "Run with the Bunker-DVI branch configuration of every algorithm. hdmapping-lio rerun with HDMapping v0.107.1 (0.107.0 regressed: Chamfer 7.6 m). hdmapping-lio-lite (michalpelka/hdmapping-lio-lite 605cfb1, mini_lio_run defaults) added. d-lio, loam-livox and map-lio rerun with local wrapper fixes not yet merged: d-lio static TF for the IMU frame 'livox', loam-livox converter skips empty clouds, map-lio lidar_pushed initialised (upstream bug). d-lio diverged and its Step 8 evaluation was stopped at the 30-min limit. Diverged: fr-lio, log-lio2 (tens of km)."
+}

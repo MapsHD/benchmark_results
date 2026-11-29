@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-29",
+  "label": "Update of the 2026-11-28 run: map-lio fixed, hdmapping-lio v0.107.1, hdmapping-lio-lite added",
+  "source": "2026-11-28 run (start_benchmark.sh, orchestration e962345) with Steps 3-8 rerun for map-lio, hdmapping-lio and hdmapping-lio-lite on the step8-per-map-timeout branch (d1aa6ea); Steps 5, 6 and 9 rerun for all algorithms",
+  "orchestration_commit": "d1aa6ea",
+  "notes": "All other algorithms are unchanged from the 2026-11-28 run. map-lio rerun with the lidar_pushed initialisation fix (upstream MAP_LIO bug; before: empty bag). hdmapping-lio rerun with HDMapping v0.107.1 (was 0.107.0). hdmapping-lio-lite (michalpelka/hdmapping-lio-lite 605cfb1, mini_lio_run defaults) added. Not scored in Step 8, as on 2026-11-28 (stopped at the 30-min limit or killed): slict, kiss-icp, d-lio, glass-lio, kiss-slam. fr-lio still has the truncated trajectory of the 2026-11-28 run (segfault)."
+}

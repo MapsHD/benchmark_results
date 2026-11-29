@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-28",
+  "label": "Full pipeline run (steps 1–9)",
+  "source": "start_benchmark.sh on branch Bunker-DVI-Dataset-reg-1, commit e962345; input bag converted with mandeye_to_bag 34dbd19 and livox_bag_aggregate 338400d",
+  "orchestration_commit": "e962345",
+  "notes": "map-lio recorded an empty bag (4 KB), so it has no trajectory, overlap or step 8 result. fr-lio segfaulted during playback; its trajectory is truncated (overlap 71%). Step 8: slict, kiss-icp, d-lio, glass-lio and kiss-slam were stopped after 30 min in the Chamfer computation (slict by hand after 2.6 h) and have no point-cloud metrics; all five had diverged clouds (Chamfer distance 10 m to 16 km) in the 2026-10-19 README results, as did slict, kiss-icp and d-lio in the 2026-10-22 run."
+}

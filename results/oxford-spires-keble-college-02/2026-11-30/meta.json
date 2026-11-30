@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-30",
+  "label": "Canonical bag, full run with 10 added algorithms (steps 1–8, 51 algorithms)",
+  "source": "start_benchmark.sh on orchestration branch canonical-new-algorithms (0abbe52, local, on KITTI-canonical cffd20d); the 9 new wrappers from local hdmapping-benchmark-canonical branches (not yet on GitHub)",
+  "orchestration_commit": "0abbe52",
+  "notes": "Adds genz-lio, fmcw-lio, glass-lio, fr-lio, resple2, vina-slam, hp2-slam, kiss-slam, pelorus and hdmapping-lio-lite; loam-livox has no canonical config. Step 8: 1 job, 900 s limit per map; i2ekf-lo, floam, d-lio, resple and fr-lio hit it (all diverged). fr-lio runs unpatched and diverges (APE 374 km): it scales IMU acceleration by 9.81 and drops buffered scans. glim stopped after 179 poses (5.9% of the walk), so its APE and map are not comparable; it covered the whole walk on 2026-10-30. Not yet published: review build."
+}

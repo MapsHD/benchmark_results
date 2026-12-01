@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-01",
+  "label": "Canonical bag, full run with 10 added algorithms (steps 1–8, 51 algorithms)",
+  "source": "start_benchmark.sh (OXFORD_SPIRES_SEQUENCE=2024-05-20-bodleian-library-02) on orchestration branch canonical-new-algorithms-oxford (d08ac45, PR #55 into Oxford-Spires); glim rerun (steps 3-8) with upstream GLIM 1a197c9 / glim_ros2 4d4ec52 and auto_quit",
+  "notes": "Adds genz-lio, fmcw-lio, glass-lio, fr-lio, resple2, vina-slam, hp2-slam, kiss-slam, pelorus and hdmapping-lio-lite; loam-livox has no canonical config. lio-ekf recorded a 19.7 GB bag and its converter ran out of memory (no session). Step 8: 1 job, 900 s limit per map; i2ekf-lo, voxel-map, floam, kiss-icp, d-lio, hp2-slam and kiss-slam hit it (all drifted). fr-lio runs unpatched and diverges. glim: the pinned GLIM (333cad4) fails in global mapping on this sequence (underconstrained velocities, thousands of iSAM2 resets; on 2026-10-31 it stopped at 36% of the walk); this row is upstream GLIM (1a197c9, glim_ros2 4d4ec52) with auto_quit, covering 99% of the walk (APE 0.78 m). The GLIM wrapper change is not yet merged.",
+  "orchestration_commit": "d08ac45"
+}

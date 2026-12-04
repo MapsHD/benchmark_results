@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-03",
+  "label": "Canonical bag, steps 1-6, 51 algorithms",
+  "source": "start_benchmark.sh (DATASET=kitti KITTI_SEQUENCE=05) on branch KITTI-canonical, commit 0dabb49; hdmapping-lio from benchmark-HDMapping_LIO-to-HDMapping 9311ea7 (HDMapping v0.107.1), hdmapping-lio-lite from a1ce588, glim from benchmark-GLIM-to-HDMapping d1a2b83 (upstream GLIM 1a197c9)",
+  "orchestration_commit": "0dabb49",
+  "notes": "Second KITTI 05 run on the canonical pipeline, with the 10 added algorithms and upstream GLIM. Ground truth: KITTI odometry poses (Velodyne frame), time offset +0.376 s fitted to the IMU (gyro z vs ground-truth yaw rate, rms 0.0044 rad/s). All algorithms with their QT64 canonical defaults except hdmapping-lio (preset 3). 48 of 50 algorithms gave a trajectory; LOAM-Livox skipped (no canonical branch). pelorus: no result (hung at 1562 of 2882 scans, stopped after 1 h 45 min). pv-lio: no result (as on KITTI 07). DALI_SLAM and MAP_LIO stop after about 155 s of 288 s, so their APE covers only that part; lego-loam records only 719 poses. voxel-map never moved (fallback alignment). Compared with 2026-11-22 most results are unchanged; much worse: rko-lio (0.30 -> 1.63 m, also regressed on KITTI 07 and Bodleian), SE3-LIO, genz, kiss, dlio, BIEVR-LIO; better: slict, ig-lio (not investigated; real-time playback varies between runs). Diverged: EllipseLIO, BIEVR-LIO, fr-lio (known, left unpatched), NV-LIOM, dlio, LIO-SAM, SR-LIO."
+}

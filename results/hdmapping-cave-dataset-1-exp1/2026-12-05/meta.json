@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-05",
+  "label": "Full pipeline run (steps 1-9), 50 algorithms",
+  "source": "HDMAPPING-CAVE-DATASET-1-50: orchestration Bunker-DVI-Dataset-reg-1 (541b5ae, with step 8 per-map timeout) plus the cave download_data.sh (exp1 Mandeye raw converted to reg-1.bag with mandeye-ws_noetic) and the dataset ground truth in step 4 (HDMappingGroundTruth/all_tum_files/lio_result_0_trajectory_tum.txt); algorithms on their Bunker-DVI-Dataset-reg-1 branches. Step 4 run one algorithm at a time.",
+  "orchestration_commit": "0980145",
+  "notes": "No result: lio-ekf (433 GB bag, bag-to-HDMapping converter ran out of memory), slict (no poses), glass-lio (diverged, ~30,000 km), pin-slam (out of memory on CPU at ~24k of 32.8k frames). NV-LIOM has a map but no APE/RPE. Diverged: d-lio, fr-lio, log-lio2, c3p-voxelmap, lio-sam. loam-livox and super-lio never moved (aligned at the first pose). Step 8 results are not published for this run: 40 of 46 maps hit the 1800 s limit and the 6 that finished score 17-85 m Chamfer (dlo 46 m vs 2.9 m on 2026-11-17), so the step 7 registration is suspect."
+}
